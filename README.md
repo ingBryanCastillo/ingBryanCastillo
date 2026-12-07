@@ -12,7 +12,7 @@
 
 <br><br>
 
-<img src="assets/tecnologias.svg" width="100%" alt="Tecnologías: JavaScript, TypeScript, Python, Java, C#, C/C++, PHP, Go, Rust, SQL, React, Node.js, PostgreSQL, MySQL, SQL Server, Linux, Docker, Nginx, GitHub Actions, Kali Linux, Burp Suite. IA: Claude, Claude Code, ChatGPT y Gemini.">
+<img src="assets/habilidades.svg" width="100%" alt="Tecnologías: JavaScript, TypeScript, Python, Java, C#, C/C++, PHP, Go, Rust, SQL, React, Node.js, PostgreSQL, MySQL, SQL Server, Linux, Docker, Nginx, GitHub Actions, Kali Linux, Burp Suite. IA: Claude, Claude Code, ChatGPT y Gemini.">
 
 <br><br>
 
