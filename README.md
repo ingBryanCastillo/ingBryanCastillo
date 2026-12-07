@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/portada.svg" width="100%" alt="Hola, soy Bryan Castillo. Ingeniería en Sistemas y Ciberseguridad. Si se puede programar, lo construyo.">
+<img src="assets/cabecera.svg" width="100%" alt="Hola, soy Bryan Castillo. Ingeniería en Sistemas y Ciberseguridad. Si se puede programar, lo construyo.">
 
 <br><br>
 
@@ -8,15 +8,15 @@
 
 <br><br>
 
-<img src="assets/proyectos.svg" width="100%" alt="Proyectos en producción: inventario de bodega, bitácora de proyectos y control de flotilla.">
+<img src="assets/vitrina.svg" width="100%" alt="Proyectos en producción: inventario de bodega, bitácora de proyectos y control de flotilla.">
 
 <br><br>
 
-<img src="assets/constelaciones.svg" width="100%" alt="Tecnologías: JavaScript, TypeScript, Python, Java, C#, C/C++, PHP, Go, Rust, SQL, React, Node.js, PostgreSQL, MySQL, SQL Server, Linux, Docker, Nginx, GitHub Actions, Kali Linux, Burp Suite. IA: Claude, Claude Code, ChatGPT y Gemini.">
+<img src="assets/stack.svg" width="100%" alt="Tecnologías: JavaScript, TypeScript, Python, Java, C#, C/C++, PHP, Go, Rust, SQL, React, Node.js, PostgreSQL, MySQL, SQL Server, Linux, Docker, Nginx, GitHub Actions, Kali Linux, Burp Suite. IA: Claude, Claude Code, ChatGPT y Gemini.">
 
 <br><br>
 
-<img src="assets/contacto.svg" width="100%" alt="Contacto: ¿Tienes una idea? Hagámosla despegar. Abierto a proyectos, trabajo y colaboraciones.">
+<img src="assets/despegue.svg" width="100%" alt="Contacto: ¿Tienes una idea? Hagámosla despegar. Abierto a proyectos, trabajo y colaboraciones.">
 
 <br><br>
 
